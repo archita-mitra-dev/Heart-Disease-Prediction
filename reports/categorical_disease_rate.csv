@@ -1,0 +1,20 @@
+feature,value,patients,disease_rate
+sex,Female,194,0.258
+sex,Male,726,0.632
+cp,asymptomatic,496,0.79
+cp,atypical angina,174,0.138
+cp,non-anginal,204,0.358
+cp,typical angina,46,0.435
+fbs,False,692,0.49
+fbs,True,138,0.681
+restecg,lv hypertrophy,188,0.564
+restecg,normal,551,0.514
+restecg,st-t abnormality,179,0.659
+exang,False,528,0.364
+exang,True,337,0.837
+slope,downsloping,63,0.778
+slope,flat,345,0.771
+slope,upsloping,203,0.384
+thal,fixed defect,46,0.761
+thal,normal,196,0.296
+thal,reversable defect,192,0.802

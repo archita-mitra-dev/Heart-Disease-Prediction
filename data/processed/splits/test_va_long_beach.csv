@@ -1,0 +1,201 @@
+id,age,sex,dataset,cp,trestbps,chol,fbs,restecg,thalch,exang,oldpeak,slope,ca,thal,num,disease
+721,63,Male,VA Long Beach,asymptomatic,140.0,260.0,False,st-t abnormality,112.0,True,3.0,flat,,,2,1
+722,44,Male,VA Long Beach,asymptomatic,130.0,209.0,False,st-t abnormality,127.0,False,0.0,,,,0,0
+723,60,Male,VA Long Beach,asymptomatic,132.0,218.0,False,st-t abnormality,140.0,True,1.5,downsloping,,,2,1
+724,55,Male,VA Long Beach,asymptomatic,142.0,228.0,False,st-t abnormality,149.0,True,2.5,upsloping,,,1,1
+725,66,Male,VA Long Beach,non-anginal,110.0,213.0,True,lv hypertrophy,99.0,True,1.3,flat,,,0,0
+726,66,Male,VA Long Beach,non-anginal,120.0,,False,st-t abnormality,120.0,False,-0.5,upsloping,,,0,0
+727,65,Male,VA Long Beach,asymptomatic,150.0,236.0,True,st-t abnormality,105.0,True,0.0,,,,3,1
+728,60,Male,VA Long Beach,non-anginal,180.0,,False,st-t abnormality,140.0,True,1.5,flat,,,0,0
+729,60,Male,VA Long Beach,non-anginal,120.0,,,normal,141.0,True,2.0,upsloping,,,3,1
+730,60,Male,VA Long Beach,atypical angina,160.0,267.0,True,st-t abnormality,157.0,False,0.5,flat,,,1,1
+731,56,Male,VA Long Beach,atypical angina,126.0,166.0,False,st-t abnormality,140.0,False,0.0,,,,0,0
+732,59,Male,VA Long Beach,asymptomatic,140.0,,False,st-t abnormality,117.0,True,1.0,flat,,,1,1
+733,62,Male,VA Long Beach,asymptomatic,110.0,,False,normal,120.0,True,0.5,flat,,normal,1,1
+734,63,Male,VA Long Beach,non-anginal,,,False,lv hypertrophy,,,,,,,1,1
+735,57,Male,VA Long Beach,asymptomatic,128.0,,True,st-t abnormality,148.0,True,1.0,flat,,,1,1
+736,62,Male,VA Long Beach,asymptomatic,120.0,220.0,False,st-t abnormality,86.0,False,0.0,,,,0,0
+737,63,Male,VA Long Beach,asymptomatic,170.0,177.0,False,normal,84.0,True,2.5,downsloping,,,4,1
+738,46,Male,VA Long Beach,asymptomatic,110.0,236.0,False,normal,125.0,True,2.0,flat,,,1,1
+739,63,Male,VA Long Beach,asymptomatic,126.0,,False,st-t abnormality,120.0,False,1.5,downsloping,,,0,0
+740,60,Male,VA Long Beach,asymptomatic,152.0,,False,st-t abnormality,118.0,True,0.0,,,reversable defect,0,0
+741,58,Male,VA Long Beach,asymptomatic,116.0,,False,normal,124.0,False,1.0,upsloping,,,2,1
+742,64,Male,VA Long Beach,asymptomatic,120.0,,True,st-t abnormality,106.0,False,2.0,flat,,,1,1
+743,63,Male,VA Long Beach,non-anginal,130.0,,False,st-t abnormality,111.0,True,0.0,,,,3,1
+744,74,Male,VA Long Beach,non-anginal,,,False,normal,,,,,,,0,0
+745,52,Male,VA Long Beach,non-anginal,128.0,,False,st-t abnormality,180.0,False,3.0,upsloping,,,2,1
+746,69,Male,VA Long Beach,asymptomatic,130.0,,True,st-t abnormality,129.0,False,1.0,flat,,fixed defect,2,1
+747,51,Male,VA Long Beach,asymptomatic,,,True,st-t abnormality,,,,,,,2,1
+748,60,Male,VA Long Beach,asymptomatic,130.0,186.0,True,st-t abnormality,140.0,True,0.5,flat,,,1,1
+749,56,Male,VA Long Beach,asymptomatic,120.0,100.0,False,normal,120.0,True,1.5,flat,0.0,reversable defect,1,1
+750,55,Male,VA Long Beach,non-anginal,,228.0,False,st-t abnormality,,,,,,,3,1
+751,54,Male,VA Long Beach,asymptomatic,,,False,st-t abnormality,,,,,,,3,1
+752,77,Male,VA Long Beach,asymptomatic,124.0,171.0,False,st-t abnormality,110.0,True,2.0,upsloping,,,3,1
+753,63,Male,VA Long Beach,asymptomatic,160.0,230.0,True,normal,105.0,True,1.0,flat,,,3,1
+754,55,Male,VA Long Beach,non-anginal,,,False,normal,155.0,False,1.5,flat,,,3,1
+755,52,Male,VA Long Beach,non-anginal,122.0,,False,normal,110.0,True,2.0,downsloping,,,2,1
+756,64,Male,VA Long Beach,asymptomatic,144.0,,False,st-t abnormality,122.0,True,1.0,flat,,,3,1
+757,60,Male,VA Long Beach,asymptomatic,,281.0,False,st-t abnormality,,,,,,,2,1
+758,60,Male,VA Long Beach,asymptomatic,120.0,,False,normal,133.0,True,2.0,upsloping,,reversable defect,0,0
+759,58,Male,VA Long Beach,asymptomatic,,203.0,True,normal,,,,,,,1,1
+760,59,Male,VA Long Beach,asymptomatic,154.0,,False,st-t abnormality,131.0,True,1.5,,0.0,,0,0
+761,61,Male,VA Long Beach,non-anginal,120.0,,False,normal,80.0,True,0.0,flat,,,3,1
+762,40,Male,VA Long Beach,asymptomatic,125.0,,True,normal,165.0,False,0.0,,,reversable defect,1,1
+763,61,Male,VA Long Beach,asymptomatic,,,True,st-t abnormality,86.0,False,1.5,flat,,reversable defect,3,1
+764,41,Male,VA Long Beach,asymptomatic,104.0,,False,st-t abnormality,111.0,False,0.0,,,,0,0
+765,57,Male,VA Long Beach,asymptomatic,,277.0,True,st-t abnormality,,,,,,,4,1
+766,63,Male,VA Long Beach,asymptomatic,136.0,,False,normal,84.0,True,0.0,,,reversable defect,2,1
+767,59,Male,VA Long Beach,asymptomatic,122.0,233.0,False,normal,117.0,True,1.3,downsloping,,,1,1
+768,51,Male,VA Long Beach,asymptomatic,128.0,,False,normal,107.0,False,0.0,,,,0,0
+769,59,Male,VA Long Beach,non-anginal,,,False,normal,128.0,True,2.0,downsloping,,,2,1
+770,42,Male,VA Long Beach,non-anginal,134.0,240.0,,normal,160.0,False,0.0,,,,0,0
+771,55,Male,VA Long Beach,non-anginal,120.0,,False,st-t abnormality,125.0,True,2.5,flat,,reversable defect,1,1
+772,63,Female,VA Long Beach,atypical angina,,,False,normal,,,,,,,0,0
+773,62,Male,VA Long Beach,asymptomatic,152.0,153.0,False,st-t abnormality,97.0,True,1.6,upsloping,,reversable defect,2,1
+774,56,Male,VA Long Beach,atypical angina,124.0,224.0,True,normal,161.0,False,2.0,flat,,,0,0
+775,53,Male,VA Long Beach,asymptomatic,126.0,,False,normal,106.0,False,0.0,,,,1,1
+776,68,Male,VA Long Beach,asymptomatic,138.0,,False,normal,130.0,True,3.0,flat,,,2,1
+777,53,Male,VA Long Beach,asymptomatic,154.0,,,st-t abnormality,140.0,True,1.5,flat,,,2,1
+778,60,Male,VA Long Beach,non-anginal,,316.0,True,st-t abnormality,,,,,,,3,1
+779,62,Male,VA Long Beach,atypical angina,,,False,normal,,,,,,,0,0
+780,59,Male,VA Long Beach,asymptomatic,178.0,,True,lv hypertrophy,120.0,True,0.0,,,reversable defect,1,1
+781,51,Male,VA Long Beach,asymptomatic,,218.0,True,lv hypertrophy,,,,,,,0,0
+782,61,Male,VA Long Beach,asymptomatic,110.0,,,normal,108.0,True,2.0,downsloping,,,2,1
+783,57,Male,VA Long Beach,asymptomatic,130.0,311.0,,st-t abnormality,148.0,True,2.0,flat,,,1,1
+784,56,Male,VA Long Beach,non-anginal,170.0,,False,lv hypertrophy,123.0,True,2.5,,,,4,1
+785,58,Male,VA Long Beach,atypical angina,126.0,,True,normal,110.0,True,2.0,flat,,,2,1
+786,69,Male,VA Long Beach,non-anginal,140.0,,,st-t abnormality,118.0,False,2.5,downsloping,,,2,1
+787,67,Male,VA Long Beach,typical angina,142.0,270.0,True,normal,125.0,False,2.5,upsloping,,,3,1
+788,58,Male,VA Long Beach,asymptomatic,120.0,,False,lv hypertrophy,106.0,True,1.5,downsloping,,reversable defect,1,1
+789,65,Male,VA Long Beach,asymptomatic,,,False,normal,,,,,,,1,1
+790,63,Male,VA Long Beach,atypical angina,,217.0,True,st-t abnormality,,,,,,,1,1
+791,55,Male,VA Long Beach,atypical angina,110.0,214.0,True,st-t abnormality,180.0,False,,,,,0,0
+792,57,Male,VA Long Beach,asymptomatic,140.0,214.0,False,st-t abnormality,144.0,True,2.0,flat,,fixed defect,2,1
+793,65,Male,VA Long Beach,typical angina,,252.0,False,normal,,,,,,,0,0
+794,54,Male,VA Long Beach,asymptomatic,136.0,220.0,False,normal,140.0,True,3.0,flat,,,3,1
+795,72,Male,VA Long Beach,non-anginal,120.0,214.0,False,normal,102.0,True,1.0,flat,,,3,1
+796,75,Male,VA Long Beach,asymptomatic,170.0,203.0,True,st-t abnormality,108.0,False,0.0,,,reversable defect,1,1
+797,49,Male,VA Long Beach,typical angina,130.0,,False,st-t abnormality,145.0,False,3.0,flat,,,2,1
+798,51,Male,VA Long Beach,non-anginal,,339.0,False,normal,,,,,,,3,1
+799,60,Male,VA Long Beach,asymptomatic,142.0,216.0,False,normal,110.0,True,2.5,flat,,,2,1
+800,64,Female,VA Long Beach,asymptomatic,142.0,276.0,False,normal,140.0,True,1.0,flat,,reversable defect,1,1
+801,58,Male,VA Long Beach,asymptomatic,132.0,458.0,True,normal,69.0,False,1.0,downsloping,,,0,0
+802,61,Male,VA Long Beach,asymptomatic,146.0,241.0,False,normal,148.0,True,3.0,downsloping,,,2,1
+803,67,Male,VA Long Beach,asymptomatic,160.0,384.0,True,st-t abnormality,130.0,True,0.0,flat,,,2,1
+804,62,Male,VA Long Beach,asymptomatic,135.0,297.0,False,normal,130.0,True,1.0,flat,,,2,1
+805,65,Male,VA Long Beach,asymptomatic,136.0,248.0,False,normal,140.0,True,4.0,downsloping,,,4,1
+806,63,Male,VA Long Beach,asymptomatic,130.0,308.0,False,normal,138.0,True,2.0,flat,,,2,1
+807,69,Male,VA Long Beach,asymptomatic,140.0,208.0,False,st-t abnormality,140.0,True,2.0,,,,3,1
+808,51,Male,VA Long Beach,asymptomatic,,227.0,True,st-t abnormality,,,,,,,0,0
+809,62,Male,VA Long Beach,asymptomatic,158.0,210.0,True,normal,112.0,True,3.0,downsloping,,,1,1
+810,55,Male,VA Long Beach,non-anginal,,245.0,True,st-t abnormality,,,,,,,1,1
+811,75,Male,VA Long Beach,asymptomatic,136.0,225.0,False,normal,112.0,True,3.0,flat,,,3,1
+812,40,Male,VA Long Beach,non-anginal,106.0,240.0,False,normal,80.0,True,0.0,,,reversable defect,0,0
+813,67,Male,VA Long Beach,asymptomatic,120.0,,True,normal,150.0,False,1.5,downsloping,,,3,1
+814,58,Male,VA Long Beach,asymptomatic,110.0,198.0,False,normal,110.0,False,0.0,,,,1,1
+815,60,Male,VA Long Beach,asymptomatic,,195.0,False,normal,,,,,,,0,0
+816,63,Male,VA Long Beach,asymptomatic,160.0,267.0,True,st-t abnormality,88.0,True,2.0,,,,3,1
+817,35,Male,VA Long Beach,non-anginal,,161.0,False,st-t abnormality,,,,,,,0,0
+818,62,Male,VA Long Beach,typical angina,112.0,258.0,False,st-t abnormality,150.0,True,,,,,1,1
+819,43,Male,VA Long Beach,asymptomatic,122.0,,False,normal,120.0,False,0.5,upsloping,,,1,1
+820,63,Male,VA Long Beach,non-anginal,130.0,,True,st-t abnormality,160.0,False,3.0,flat,,,0,0
+821,68,Male,VA Long Beach,non-anginal,150.0,195.0,True,normal,132.0,False,0.0,,,fixed defect,1,1
+822,65,Male,VA Long Beach,asymptomatic,150.0,235.0,False,normal,120.0,True,1.5,flat,,,3,1
+823,48,Male,VA Long Beach,non-anginal,102.0,,,st-t abnormality,110.0,True,1.0,downsloping,,,1,1
+824,63,Male,VA Long Beach,asymptomatic,96.0,305.0,False,st-t abnormality,121.0,True,1.0,upsloping,,,1,1
+825,64,Male,VA Long Beach,asymptomatic,130.0,223.0,False,st-t abnormality,128.0,False,0.5,flat,,,0,0
+826,61,Male,VA Long Beach,asymptomatic,120.0,282.0,False,st-t abnormality,135.0,True,4.0,downsloping,,fixed defect,3,1
+827,50,Male,VA Long Beach,asymptomatic,144.0,349.0,False,lv hypertrophy,120.0,True,1.0,upsloping,,reversable defect,1,1
+828,59,Male,VA Long Beach,asymptomatic,124.0,,False,normal,117.0,True,1.0,flat,,,1,1
+829,55,Male,VA Long Beach,asymptomatic,150.0,160.0,False,st-t abnormality,150.0,False,0.0,,,,0,0
+830,45,Male,VA Long Beach,non-anginal,,236.0,False,normal,,,,,,,0,0
+831,65,Male,VA Long Beach,asymptomatic,,312.0,False,lv hypertrophy,,,,,,,3,1
+832,61,Male,VA Long Beach,atypical angina,,283.0,False,normal,,,,,,,0,0
+833,49,Male,VA Long Beach,non-anginal,,142.0,False,normal,,,,,,,3,1
+834,72,Male,VA Long Beach,asymptomatic,,211.0,False,normal,,,,,,,1,1
+835,50,Male,VA Long Beach,asymptomatic,,218.0,False,normal,,,,,,,1,1
+836,64,Male,VA Long Beach,asymptomatic,,306.0,True,st-t abnormality,,,,,,,3,1
+837,55,Male,VA Long Beach,asymptomatic,116.0,186.0,True,st-t abnormality,102.0,False,0.0,,,,2,1
+838,63,Male,VA Long Beach,asymptomatic,110.0,252.0,False,st-t abnormality,140.0,True,2.0,flat,,,2,1
+839,59,Male,VA Long Beach,asymptomatic,125.0,222.0,False,normal,135.0,True,2.5,downsloping,,,3,1
+840,56,Male,VA Long Beach,asymptomatic,,,False,lv hypertrophy,,,,,,,1,1
+841,62,Male,VA Long Beach,non-anginal,,,True,st-t abnormality,,,,,,,2,1
+842,74,Male,VA Long Beach,asymptomatic,150.0,258.0,True,st-t abnormality,130.0,True,4.0,downsloping,,,3,1
+843,54,Male,VA Long Beach,asymptomatic,130.0,202.0,True,normal,112.0,True,2.0,flat,,,1,1
+844,57,Male,VA Long Beach,asymptomatic,110.0,197.0,False,lv hypertrophy,100.0,False,0.0,,,,0,0
+845,62,Male,VA Long Beach,non-anginal,,204.0,False,st-t abnormality,,,,,,,1,1
+846,76,Male,VA Long Beach,non-anginal,104.0,,False,lv hypertrophy,120.0,False,3.5,downsloping,,,4,1
+847,54,Female,VA Long Beach,asymptomatic,138.0,274.0,False,normal,105.0,True,1.5,flat,,,1,1
+848,70,Male,VA Long Beach,asymptomatic,170.0,192.0,False,st-t abnormality,129.0,True,3.0,downsloping,,,2,1
+849,61,Female,VA Long Beach,atypical angina,140.0,298.0,True,normal,120.0,True,0.0,,,reversable defect,0,0
+850,48,Male,VA Long Beach,asymptomatic,,272.0,False,st-t abnormality,,,,,,,0,0
+851,48,Male,VA Long Beach,non-anginal,132.0,220.0,True,st-t abnormality,162.0,False,0.0,,,fixed defect,1,1
+852,61,Male,VA Long Beach,typical angina,142.0,200.0,True,st-t abnormality,100.0,False,1.5,downsloping,,,3,1
+853,66,Male,VA Long Beach,asymptomatic,112.0,261.0,False,normal,140.0,False,1.5,upsloping,,,1,1
+854,68,Male,VA Long Beach,typical angina,,181.0,True,st-t abnormality,,,,,,,0,0
+855,55,Male,VA Long Beach,asymptomatic,172.0,260.0,False,normal,73.0,False,2.0,,,,3,1
+856,62,Male,VA Long Beach,non-anginal,120.0,220.0,False,lv hypertrophy,86.0,False,0.0,,,,0,0
+857,71,Male,VA Long Beach,non-anginal,,221.0,False,normal,,,,,,,3,1
+858,74,Male,VA Long Beach,typical angina,,216.0,True,normal,,,,,,,3,1
+859,53,Male,VA Long Beach,non-anginal,155.0,175.0,True,st-t abnormality,160.0,False,,,,fixed defect,0,0
+860,58,Male,VA Long Beach,non-anginal,150.0,219.0,False,st-t abnormality,118.0,True,0.0,,,,2,1
+861,75,Male,VA Long Beach,asymptomatic,160.0,310.0,True,normal,112.0,True,2.0,downsloping,,reversable defect,0,0
+862,56,Male,VA Long Beach,non-anginal,,208.0,True,st-t abnormality,,,,,,,4,1
+863,58,Male,VA Long Beach,non-anginal,,232.0,False,st-t abnormality,,,,,,,2,1
+864,64,Male,VA Long Beach,asymptomatic,134.0,273.0,False,normal,102.0,True,4.0,downsloping,,,4,1
+865,54,Male,VA Long Beach,non-anginal,,203.0,False,st-t abnormality,,,,,,,0,0
+866,54,Male,VA Long Beach,atypical angina,,182.0,False,st-t abnormality,,,,,,,0,0
+867,59,Male,VA Long Beach,asymptomatic,140.0,274.0,False,normal,154.0,True,2.0,flat,,,0,0
+868,55,Male,VA Long Beach,asymptomatic,,204.0,True,st-t abnormality,,,,,,,1,1
+869,57,Male,VA Long Beach,asymptomatic,144.0,270.0,True,st-t abnormality,160.0,True,2.0,flat,,,3,1
+870,61,Male,VA Long Beach,asymptomatic,,292.0,False,st-t abnormality,,,,,,,3,1
+871,41,Male,VA Long Beach,asymptomatic,150.0,171.0,False,normal,128.0,True,1.5,flat,,,0,0
+872,71,Male,VA Long Beach,asymptomatic,130.0,221.0,False,st-t abnormality,115.0,True,0.0,,,,3,1
+873,38,Male,VA Long Beach,asymptomatic,110.0,289.0,False,normal,105.0,True,1.5,downsloping,,,1,1
+874,55,Male,VA Long Beach,asymptomatic,158.0,217.0,False,normal,110.0,True,2.5,flat,,,1,1
+875,56,Male,VA Long Beach,asymptomatic,128.0,223.0,False,st-t abnormality,119.0,True,2.0,downsloping,,,2,1
+876,69,Male,VA Long Beach,asymptomatic,,,True,normal,,,,,,,2,1
+877,64,Male,VA Long Beach,asymptomatic,150.0,193.0,False,st-t abnormality,135.0,True,0.5,flat,,,2,1
+878,72,Male,VA Long Beach,asymptomatic,160.0,,True,lv hypertrophy,130.0,False,1.5,,,,2,1
+879,69,Male,VA Long Beach,asymptomatic,,210.0,True,st-t abnormality,,,,,,,2,1
+880,56,Male,VA Long Beach,asymptomatic,,282.0,True,normal,,,,,,,1,1
+881,62,Male,VA Long Beach,asymptomatic,,170.0,False,st-t abnormality,120.0,True,3.0,,,,4,1
+882,67,Male,VA Long Beach,asymptomatic,,369.0,False,normal,,,,,,,3,1
+883,57,Male,VA Long Beach,asymptomatic,156.0,173.0,False,lv hypertrophy,119.0,True,3.0,downsloping,,,3,1
+884,69,Male,VA Long Beach,asymptomatic,,289.0,True,st-t abnormality,,,,,,,3,1
+885,51,Male,VA Long Beach,asymptomatic,,,True,lv hypertrophy,,,,,,reversable defect,1,1
+886,48,Male,VA Long Beach,asymptomatic,140.0,,False,normal,159.0,True,1.5,upsloping,,,3,1
+887,69,Male,VA Long Beach,asymptomatic,122.0,216.0,True,lv hypertrophy,84.0,True,0.0,,,reversable defect,2,1
+888,69,Male,VA Long Beach,non-anginal,,271.0,False,lv hypertrophy,,,,,,,0,0
+889,64,Male,VA Long Beach,asymptomatic,,244.0,True,st-t abnormality,,,,,,,2,1
+890,57,Male,VA Long Beach,atypical angina,180.0,285.0,True,st-t abnormality,120.0,False,0.8,,,,1,1
+891,53,Male,VA Long Beach,asymptomatic,124.0,243.0,False,normal,122.0,True,2.0,flat,,reversable defect,1,1
+892,37,Male,VA Long Beach,non-anginal,118.0,240.0,False,lv hypertrophy,165.0,False,1.0,flat,,normal,0,0
+893,67,Male,VA Long Beach,asymptomatic,140.0,219.0,False,st-t abnormality,122.0,True,2.0,flat,,reversable defect,3,1
+894,74,Male,VA Long Beach,non-anginal,140.0,237.0,True,normal,94.0,False,0.0,,,,1,1
+895,63,Male,VA Long Beach,atypical angina,,165.0,False,st-t abnormality,,,,,,,0,0
+896,58,Male,VA Long Beach,asymptomatic,100.0,213.0,False,st-t abnormality,110.0,False,0.0,,,,0,0
+897,61,Male,VA Long Beach,asymptomatic,190.0,287.0,True,lv hypertrophy,150.0,True,2.0,downsloping,,,4,1
+898,64,Male,VA Long Beach,asymptomatic,130.0,258.0,True,lv hypertrophy,130.0,False,0.0,,,fixed defect,2,1
+899,58,Male,VA Long Beach,asymptomatic,160.0,256.0,True,lv hypertrophy,113.0,True,1.0,upsloping,,,3,1
+900,60,Male,VA Long Beach,asymptomatic,130.0,186.0,True,lv hypertrophy,140.0,True,0.5,flat,,,1,1
+901,57,Male,VA Long Beach,asymptomatic,122.0,264.0,False,lv hypertrophy,100.0,False,0.0,,,,1,1
+902,55,Male,VA Long Beach,non-anginal,,,False,st-t abnormality,,,,,,,0,0
+903,55,Male,VA Long Beach,asymptomatic,120.0,226.0,False,lv hypertrophy,127.0,True,1.7,downsloping,,reversable defect,1,1
+904,56,Male,VA Long Beach,asymptomatic,130.0,203.0,True,normal,98.0,False,1.5,flat,,reversable defect,1,1
+905,57,Male,VA Long Beach,asymptomatic,130.0,207.0,False,st-t abnormality,96.0,True,1.0,flat,,,0,0
+906,61,Male,VA Long Beach,non-anginal,,284.0,False,normal,,,,,,,1,1
+907,61,Male,VA Long Beach,non-anginal,120.0,337.0,False,normal,98.0,True,0.0,,,,3,1
+908,58,Male,VA Long Beach,non-anginal,150.0,219.0,False,st-t abnormality,118.0,True,0.0,,,,2,1
+909,74,Male,VA Long Beach,asymptomatic,155.0,310.0,False,normal,112.0,True,1.5,downsloping,,,2,1
+910,68,Male,VA Long Beach,non-anginal,134.0,254.0,True,normal,151.0,True,0.0,,,normal,0,0
+911,51,Female,VA Long Beach,asymptomatic,114.0,258.0,True,lv hypertrophy,96.0,False,1.0,upsloping,,,0,0
+912,62,Male,VA Long Beach,asymptomatic,160.0,254.0,True,st-t abnormality,108.0,True,3.0,flat,,,4,1
+913,53,Male,VA Long Beach,asymptomatic,144.0,300.0,True,st-t abnormality,128.0,True,1.5,flat,,,3,1
+914,62,Male,VA Long Beach,asymptomatic,158.0,170.0,False,st-t abnormality,138.0,True,0.0,,,,1,1
+915,46,Male,VA Long Beach,asymptomatic,134.0,310.0,False,normal,126.0,False,0.0,,,normal,2,1
+916,54,Female,VA Long Beach,asymptomatic,127.0,333.0,True,st-t abnormality,154.0,False,0.0,,,,1,1
+917,62,Male,VA Long Beach,typical angina,,139.0,False,st-t abnormality,,,,,,,0,0
+918,55,Male,VA Long Beach,asymptomatic,122.0,223.0,True,st-t abnormality,100.0,False,0.0,,,fixed defect,2,1
+919,58,Male,VA Long Beach,asymptomatic,,385.0,True,lv hypertrophy,,,,,,,0,0
+920,62,Male,VA Long Beach,atypical angina,120.0,254.0,False,lv hypertrophy,93.0,True,0.0,,,,1,1

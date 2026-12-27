@@ -1,0 +1,124 @@
+id,age,sex,dataset,cp,trestbps,chol,fbs,restecg,thalch,exang,oldpeak,slope,ca,thal,num,disease
+598,32,Male,Switzerland,typical angina,95.0,,,normal,127.0,False,0.7,upsloping,,,1,1
+599,34,Male,Switzerland,asymptomatic,115.0,,,,154.0,False,0.2,upsloping,,,1,1
+600,35,Male,Switzerland,asymptomatic,,,,normal,130.0,True,,,,reversable defect,3,1
+601,36,Male,Switzerland,asymptomatic,110.0,,,normal,125.0,True,1.0,flat,,fixed defect,1,1
+602,38,Female,Switzerland,asymptomatic,105.0,,,normal,166.0,False,2.8,upsloping,,,2,1
+603,38,Female,Switzerland,asymptomatic,110.0,,False,normal,156.0,False,0.0,flat,,normal,1,1
+604,38,Male,Switzerland,non-anginal,100.0,,,normal,179.0,False,-1.1,upsloping,,,0,0
+605,38,Male,Switzerland,non-anginal,115.0,,False,normal,128.0,True,0.0,flat,,reversable defect,1,1
+606,38,Male,Switzerland,asymptomatic,135.0,,,normal,150.0,False,0.0,,,normal,2,1
+607,38,Male,Switzerland,asymptomatic,150.0,,,normal,120.0,True,,,,normal,1,1
+608,40,Male,Switzerland,asymptomatic,95.0,,,st-t abnormality,144.0,False,0.0,upsloping,,,2,1
+609,41,Male,Switzerland,asymptomatic,125.0,,,normal,176.0,False,1.6,upsloping,,,2,1
+610,42,Male,Switzerland,asymptomatic,105.0,,,normal,128.0,True,-1.5,downsloping,,,1,1
+611,42,Male,Switzerland,asymptomatic,145.0,,False,normal,99.0,True,0.0,flat,,,2,1
+612,43,Male,Switzerland,asymptomatic,100.0,,,normal,122.0,False,1.5,downsloping,,,3,1
+613,43,Male,Switzerland,asymptomatic,115.0,,False,normal,145.0,True,2.0,flat,,reversable defect,4,1
+614,43,Male,Switzerland,asymptomatic,140.0,,False,st-t abnormality,140.0,True,0.5,upsloping,,reversable defect,2,1
+615,45,Male,Switzerland,non-anginal,110.0,,,normal,138.0,False,-0.1,upsloping,,,0,0
+616,46,Male,Switzerland,asymptomatic,100.0,,,st-t abnormality,133.0,False,-2.6,flat,,,1,1
+617,46,Male,Switzerland,asymptomatic,115.0,,False,normal,113.0,True,1.5,flat,,reversable defect,1,1
+618,47,Male,Switzerland,non-anginal,110.0,,,normal,120.0,True,0.0,,,normal,1,1
+619,47,Male,Switzerland,non-anginal,155.0,,False,normal,118.0,True,1.0,flat,,normal,3,1
+620,47,Male,Switzerland,asymptomatic,110.0,,,st-t abnormality,149.0,False,2.1,upsloping,,,2,1
+621,47,Male,Switzerland,asymptomatic,160.0,,False,normal,124.0,True,0.0,flat,,reversable defect,1,1
+622,48,Male,Switzerland,asymptomatic,115.0,,,normal,128.0,False,0.0,flat,,fixed defect,2,1
+623,50,Female,Switzerland,asymptomatic,160.0,,,normal,110.0,False,0.0,,,normal,1,1
+624,50,Male,Switzerland,asymptomatic,115.0,,False,normal,120.0,True,0.5,flat,,fixed defect,3,1
+625,50,Male,Switzerland,asymptomatic,120.0,,False,st-t abnormality,156.0,True,0.0,upsloping,,fixed defect,3,1
+626,50,Male,Switzerland,asymptomatic,145.0,,,normal,139.0,True,0.7,flat,,,1,1
+627,51,Female,Switzerland,asymptomatic,120.0,,,normal,127.0,True,1.5,upsloping,,,2,1
+628,51,Male,Switzerland,asymptomatic,110.0,,,normal,92.0,False,0.0,flat,,,4,1
+629,51,Male,Switzerland,asymptomatic,120.0,,True,normal,104.0,False,0.0,flat,,normal,3,1
+630,51,Male,Switzerland,asymptomatic,130.0,,,normal,170.0,False,-0.7,upsloping,,,2,1
+631,51,Male,Switzerland,asymptomatic,130.0,,,st-t abnormality,163.0,False,0.0,,,reversable defect,1,1
+632,51,Male,Switzerland,asymptomatic,140.0,,False,normal,60.0,False,0.0,flat,,normal,2,1
+633,51,Male,Switzerland,asymptomatic,95.0,,,normal,126.0,False,2.2,flat,,,2,1
+634,52,Male,Switzerland,asymptomatic,130.0,,,normal,120.0,False,0.0,flat,,reversable defect,2,1
+635,52,Male,Switzerland,asymptomatic,135.0,,,normal,128.0,True,2.0,flat,,reversable defect,2,1
+636,52,Male,Switzerland,asymptomatic,165.0,,,normal,122.0,True,1.0,upsloping,,reversable defect,2,1
+637,52,Male,Switzerland,asymptomatic,95.0,,,normal,82.0,True,,,,,2,1
+638,53,Male,Switzerland,atypical angina,120.0,,False,normal,95.0,False,0.0,flat,,normal,3,1
+639,53,Male,Switzerland,atypical angina,130.0,,,st-t abnormality,120.0,False,0.7,downsloping,,,0,0
+640,53,Male,Switzerland,non-anginal,105.0,,False,normal,115.0,False,0.0,flat,,reversable defect,1,1
+641,53,Male,Switzerland,non-anginal,160.0,,,lv hypertrophy,122.0,True,0.0,,,reversable defect,1,1
+642,53,Male,Switzerland,asymptomatic,120.0,,,normal,120.0,False,0.0,flat,,reversable defect,1,1
+643,53,Male,Switzerland,asymptomatic,125.0,,,normal,120.0,False,1.5,upsloping,,,4,1
+644,53,Male,Switzerland,asymptomatic,130.0,,False,lv hypertrophy,135.0,True,1.0,flat,,reversable defect,2,1
+645,53,Male,Switzerland,asymptomatic,80.0,,,normal,141.0,True,2.0,downsloping,,,0,0
+646,54,Male,Switzerland,asymptomatic,120.0,,False,normal,155.0,False,0.0,flat,,reversable defect,2,1
+647,54,Male,Switzerland,asymptomatic,130.0,,,normal,110.0,True,3.0,flat,,reversable defect,3,1
+648,54,Male,Switzerland,asymptomatic,180.0,,,normal,150.0,False,1.5,flat,,reversable defect,1,1
+649,55,Male,Switzerland,atypical angina,140.0,,,st-t abnormality,150.0,False,0.2,upsloping,,,0,0
+650,55,Male,Switzerland,asymptomatic,115.0,,,normal,155.0,False,0.1,flat,,,1,1
+651,55,Male,Switzerland,asymptomatic,120.0,,False,st-t abnormality,92.0,False,0.3,upsloping,,reversable defect,4,1
+652,55,Male,Switzerland,asymptomatic,140.0,,False,normal,83.0,False,0.0,flat,,reversable defect,2,1
+653,56,Male,Switzerland,non-anginal,120.0,,False,normal,97.0,False,0.0,flat,,reversable defect,0,0
+654,56,Male,Switzerland,non-anginal,125.0,,,normal,98.0,False,-2.0,flat,,reversable defect,2,1
+655,56,Male,Switzerland,non-anginal,155.0,,False,st-t abnormality,99.0,False,0.0,flat,,normal,2,1
+656,56,Male,Switzerland,asymptomatic,115.0,,,st-t abnormality,82.0,False,-1.0,upsloping,,,1,1
+657,56,Male,Switzerland,asymptomatic,120.0,,False,st-t abnormality,100.0,True,-1.0,downsloping,,reversable defect,2,1
+658,56,Male,Switzerland,asymptomatic,120.0,,False,st-t abnormality,148.0,False,0.0,flat,,,2,1
+659,56,Male,Switzerland,asymptomatic,125.0,,True,normal,103.0,True,1.0,flat,,reversable defect,3,1
+660,56,Male,Switzerland,asymptomatic,140.0,,,normal,121.0,True,1.8,upsloping,,,1,1
+661,57,Male,Switzerland,non-anginal,105.0,,,normal,148.0,False,0.3,flat,,,1,1
+662,57,Male,Switzerland,asymptomatic,110.0,,,st-t abnormality,131.0,True,1.4,upsloping,1.0,,3,1
+663,57,Male,Switzerland,asymptomatic,140.0,,False,normal,120.0,True,2.0,flat,,fixed defect,2,1
+664,57,Male,Switzerland,asymptomatic,140.0,,,normal,100.0,True,0.0,,,fixed defect,3,1
+665,57,Male,Switzerland,asymptomatic,160.0,,,normal,98.0,True,2.0,flat,,reversable defect,2,1
+666,57,Male,Switzerland,asymptomatic,95.0,,,normal,182.0,False,0.7,downsloping,,,1,1
+667,58,Male,Switzerland,asymptomatic,115.0,,,normal,138.0,False,0.5,upsloping,,,1,1
+668,58,Male,Switzerland,asymptomatic,130.0,,False,st-t abnormality,100.0,True,1.0,flat,,fixed defect,4,1
+669,58,Male,Switzerland,asymptomatic,170.0,,,st-t abnormality,105.0,True,0.0,,,normal,1,1
+670,59,Male,Switzerland,non-anginal,125.0,,,normal,175.0,False,2.6,flat,,,1,1
+671,59,Male,Switzerland,asymptomatic,110.0,,,normal,94.0,False,0.0,,,fixed defect,3,1
+672,59,Male,Switzerland,asymptomatic,120.0,,False,normal,115.0,False,0.0,flat,,normal,2,1
+673,59,Male,Switzerland,asymptomatic,125.0,,,normal,119.0,True,0.9,upsloping,,,1,1
+674,59,Male,Switzerland,asymptomatic,135.0,,False,normal,115.0,True,1.0,flat,,reversable defect,1,1
+675,60,Male,Switzerland,non-anginal,115.0,,,normal,143.0,False,2.4,upsloping,,,1,1
+676,60,Male,Switzerland,asymptomatic,125.0,,,normal,110.0,False,0.1,upsloping,2.0,,3,1
+677,60,Male,Switzerland,asymptomatic,130.0,,,st-t abnormality,130.0,True,1.1,downsloping,1.0,,1,1
+678,60,Male,Switzerland,asymptomatic,135.0,,False,normal,63.0,True,0.5,upsloping,,reversable defect,3,1
+679,60,Male,Switzerland,asymptomatic,160.0,,False,st-t abnormality,99.0,True,0.5,flat,,reversable defect,3,1
+680,60,Male,Switzerland,asymptomatic,160.0,,,normal,149.0,False,0.4,flat,,,1,1
+681,61,Male,Switzerland,non-anginal,200.0,,,st-t abnormality,70.0,False,0.0,,,normal,3,1
+682,61,Male,Switzerland,asymptomatic,105.0,,,normal,110.0,True,1.5,upsloping,,,1,1
+683,61,Male,Switzerland,asymptomatic,110.0,,,normal,113.0,False,1.4,flat,,,1,1
+684,61,Male,Switzerland,asymptomatic,125.0,,False,normal,105.0,True,0.0,downsloping,,reversable defect,3,1
+685,61,Male,Switzerland,asymptomatic,130.0,,False,lv hypertrophy,115.0,False,0.0,flat,,reversable defect,3,1
+686,61,Male,Switzerland,asymptomatic,130.0,,,normal,77.0,False,2.5,flat,,,3,1
+687,61,Male,Switzerland,asymptomatic,150.0,,False,normal,105.0,True,0.0,flat,,reversable defect,1,1
+688,61,Male,Switzerland,asymptomatic,150.0,,False,normal,117.0,True,2.0,flat,,reversable defect,2,1
+689,61,Male,Switzerland,asymptomatic,160.0,,True,st-t abnormality,145.0,False,1.0,flat,,reversable defect,2,1
+690,62,Female,Switzerland,typical angina,140.0,,,normal,143.0,False,0.0,,,normal,2,1
+691,62,Female,Switzerland,asymptomatic,120.0,,,st-t abnormality,123.0,True,1.7,downsloping,,,1,1
+692,62,Male,Switzerland,typical angina,120.0,,,lv hypertrophy,134.0,False,-0.8,flat,2.0,,1,1
+693,62,Male,Switzerland,non-anginal,160.0,,False,normal,72.0,True,0.0,flat,,normal,3,1
+694,62,Male,Switzerland,asymptomatic,115.0,,,normal,128.0,True,2.5,downsloping,,,2,1
+695,62,Male,Switzerland,asymptomatic,115.0,,,normal,72.0,True,-0.5,flat,,normal,1,1
+696,62,Male,Switzerland,asymptomatic,150.0,,,st-t abnormality,78.0,False,2.0,flat,,reversable defect,3,1
+697,63,Male,Switzerland,asymptomatic,100.0,,,normal,109.0,False,-0.9,flat,,,1,1
+698,63,Male,Switzerland,asymptomatic,140.0,,,lv hypertrophy,149.0,False,2.0,upsloping,,,2,1
+699,63,Male,Switzerland,asymptomatic,150.0,,False,normal,86.0,True,2.0,flat,,,3,1
+700,63,Male,Switzerland,asymptomatic,150.0,,,st-t abnormality,154.0,False,3.7,upsloping,,,3,1
+701,63,Male,Switzerland,asymptomatic,185.0,,False,normal,98.0,True,0.0,upsloping,,reversable defect,1,1
+702,64,Female,Switzerland,asymptomatic,200.0,,False,normal,140.0,True,1.0,flat,,normal,3,1
+703,64,Female,Switzerland,asymptomatic,95.0,,,normal,145.0,False,1.1,downsloping,,,1,1
+704,64,Male,Switzerland,asymptomatic,110.0,,,normal,114.0,True,1.3,downsloping,,,1,1
+705,65,Male,Switzerland,asymptomatic,115.0,,False,normal,93.0,True,0.0,flat,,reversable defect,1,1
+706,65,Male,Switzerland,asymptomatic,145.0,,,st-t abnormality,67.0,False,,,,fixed defect,3,1
+707,65,Male,Switzerland,asymptomatic,155.0,,,normal,154.0,False,1.0,upsloping,,,0,0
+708,65,Male,Switzerland,asymptomatic,160.0,,True,st-t abnormality,122.0,False,,,,reversable defect,3,1
+709,66,Female,Switzerland,asymptomatic,155.0,,,normal,90.0,False,0.0,,,reversable defect,1,1
+710,66,Male,Switzerland,asymptomatic,150.0,,False,normal,108.0,True,2.0,flat,,reversable defect,3,1
+711,67,Male,Switzerland,typical angina,145.0,,False,lv hypertrophy,125.0,False,0.0,flat,,normal,2,1
+712,68,Male,Switzerland,asymptomatic,135.0,,False,st-t abnormality,120.0,True,0.0,upsloping,,reversable defect,3,1
+713,68,Male,Switzerland,asymptomatic,145.0,,,normal,136.0,False,1.8,upsloping,,,1,1
+714,69,Male,Switzerland,asymptomatic,135.0,,False,normal,130.0,False,0.0,flat,,fixed defect,1,1
+715,69,Male,Switzerland,asymptomatic,,,False,st-t abnormality,,,,,,reversable defect,3,1
+716,70,Male,Switzerland,asymptomatic,115.0,,False,st-t abnormality,92.0,True,0.0,flat,,reversable defect,1,1
+717,70,Male,Switzerland,asymptomatic,140.0,,True,normal,157.0,True,2.0,flat,,reversable defect,3,1
+718,72,Male,Switzerland,non-anginal,160.0,,,lv hypertrophy,114.0,False,1.6,flat,2.0,,0,0
+719,73,Female,Switzerland,non-anginal,160.0,,False,st-t abnormality,121.0,False,0.0,upsloping,,normal,1,1
+720,74,Male,Switzerland,atypical angina,145.0,,,st-t abnormality,123.0,False,1.3,upsloping,,,1,1

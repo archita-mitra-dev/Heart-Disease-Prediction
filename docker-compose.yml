@@ -1,0 +1,19 @@
+services:
+  db:
+    image: postgres:17
+    environment: { POSTGRES_PASSWORD: heart, POSTGRES_DB: heart }
+    volumes: [pgdata:/var/lib/postgresql/data]
+    healthcheck: { test: ["CMD", "pg_isready", "-U", "postgres", "-d", "heart"], interval: 3s, retries: 15 }
+  api:
+    build: { context: ., dockerfile: backend/Dockerfile }
+    environment: { DATABASE_URL: "postgresql://postgres:heart@db:5432/heart" }
+    depends_on: { db: { condition: service_healthy } }
+  web:
+    image: node:22-slim
+    working_dir: /app
+    command: sh -c "npm install && npm run dev -- --host"
+    environment: { API_URL: "http://api:8000" }
+    volumes: ["./frontend:/app", /app/node_modules]
+    ports: ["5173:5173"]
+    depends_on: [api]
+volumes: { pgdata: {} }

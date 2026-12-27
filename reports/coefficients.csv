@@ -1,0 +1,16 @@
+,coefficient
+cat__cp_asymptomatic,0.741
+cat__sex_Male,0.712
+num__oldpeak,0.47
+cat__exang_True,0.433
+num__thalch,-0.414
+cat__cp_non-anginal,-0.357
+cat__cp_typical angina,-0.207
+cat__restecg_lv hypertrophy,0.19
+cat__cp_atypical angina,-0.177
+num__age,0.156
+cat__restecg_normal,-0.15
+num__trestbps,0.144
+num__chol,0.098
+cat__restecg_st-t abnormality,-0.04
+cat__fbs_True,0.032

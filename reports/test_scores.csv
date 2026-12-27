@@ -1,0 +1,5 @@
+test_set,patients,disease,healthy,auc,auc_low,auc_high,brier,mean_predicted_risk,actual_disease_rate
+hungary,293,106,187,0.878,0.832,0.919,0.135,0.415,0.362
+internal,61,28,33,0.955,0.897,0.995,0.111,0.479,0.459
+switzerland,123,115,8,0.752,0.573,0.91,0.173,0.626,0.935
+va_long_beach,200,149,51,0.734,0.647,0.808,0.178,0.638,0.745
