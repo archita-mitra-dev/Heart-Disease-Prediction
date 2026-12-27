@@ -4,8 +4,8 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
-STEPS = [[f"run_phase{i}.py"] for i in range(1, 6)] + [["predict.py", "examples/patient.json"]]
+STEPS = [["-m", f"scripts.run_phase{i}"] for i in range(1, 6)] + [["predict.py", "examples/patient.json"]]
 
 for step in STEPS:
-    print(f"\n===== {step[0]} =====", flush=True)
+    print(f"\n===== {' '.join(step)} =====", flush=True)
     subprocess.run([sys.executable, *step], cwd=ROOT, check=True)

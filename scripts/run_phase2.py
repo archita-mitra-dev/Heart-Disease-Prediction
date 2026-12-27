@@ -9,7 +9,7 @@ from src.split import make_splits
 
 def main():
     if not C.CLEAN_PATH.exists():
-        raise SystemExit("Run run_phase1.py first.")
+        raise SystemExit("Run python -m scripts.run_phase1 first.")
     splits = make_splits(pd.read_csv(C.CLEAN_PATH))
 
     C.SPLIT_DIR.mkdir(parents=True, exist_ok=True)

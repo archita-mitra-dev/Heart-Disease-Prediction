@@ -11,7 +11,7 @@ from src.preprocess import features
 def main():
     path = C.SPLIT_DIR / "train.csv"
     if not path.exists():
-        raise SystemExit("Run run_phase2.py first.")
+        raise SystemExit("Run python -m scripts.run_phase2 first.")
     train = pd.read_csv(path)
     X, y = features(train), train[C.TARGET]
 

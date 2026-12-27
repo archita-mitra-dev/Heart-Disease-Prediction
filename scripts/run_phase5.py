@@ -12,7 +12,7 @@ from src.preprocess import features
 
 def main():
     if not C.THRESHOLD_PATH.exists():
-        raise SystemExit("Run run_phase4.py first.")
+        raise SystemExit("Run python -m scripts.run_phase4 first.")
     model = joblib.load(C.MODEL_PATH)
 
     est = model.named_steps["model"]

@@ -31,7 +31,7 @@ def plot_confusion(rows):
 
 def main():
     if not C.MODEL_PATH.exists():
-        raise SystemExit("Run run_phase3.py first.")
+        raise SystemExit("Run python -m scripts.run_phase3 first.")
     model = joblib.load(C.MODEL_PATH)
 
     # Fixed from training data before any test file is opened.
