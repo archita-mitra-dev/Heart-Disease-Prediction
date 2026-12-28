@@ -69,6 +69,19 @@ export default function Checker() {
               <h3>{result.flagged ? 'Flagged for a second look' : 'Not flagged'}</h3>
               <p>Model score out of 100. The flag starts at {Math.round(result.cutoff * 100)}.</p>
               {result.notes.map(n => <small key={n}>{n}</small>)}
+              {result.explanation?.length > 0 && <div className="explanation">
+                <h4>What moved this score</h4>
+                <p>SHAP shows how these inputs shifted the model score relative to its training baseline. It does not show causes or medical importance.</p>
+                <ul>{result.explanation.map(item => (
+                  <li key={item.feature}>
+                    <span><b>{item.feature}</b><small>{item.value}</small></span>
+                    <b className={item.direction === 'raises' ? 'raises' : 'lowers'}>
+                      {item.direction === 'raises' ? '↑' : '↓'} {item.direction} score
+                    </b>
+                  </li>
+                ))}</ul>
+                <small>Contributions are in log-odds, not percentage points. Correlated inputs can share or redistribute attribution.</small>
+              </div>}
             </div>
           </div>
         )}

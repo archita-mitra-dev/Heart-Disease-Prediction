@@ -26,6 +26,13 @@ input[type=number], select { display: block; width: 100%; padding: .6rem; font: 
 .result { display: flex; flex-wrap: wrap; gap: 2rem; align-items: center; margin: 2rem 0; }
 .result strong { font-size: 8rem; line-height: 1; }
 .result small { display: block; }
+.explanation { flex-basis: 100%; max-width: 48rem; padding: 1.25rem; background: white; border-left: 4px solid var(--ink); }
+.explanation h4 { margin: 0; font-size: 1.25rem; }
+.explanation p { max-width: 60ch; }
+.explanation li { align-items: center; }
+.explanation li small { color: #555; }
+.raises { color: var(--red); }
+.lowers { color: #287a70; }
 .flag { color: var(--red); }
 ul { list-style: none; padding: 0; }
 li { display: flex; justify-content: space-between; gap: 1rem; padding: .7rem 0; border-bottom: 1px solid var(--grid); }

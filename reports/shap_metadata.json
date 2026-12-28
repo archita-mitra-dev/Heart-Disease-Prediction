@@ -1,0 +1,7 @@
+{
+  "explanation_space": "log_odds",
+  "baseline_log_odds": -0.17629581820849283,
+  "background_rows": 100,
+  "max_additivity_error_log_odds": 8.881784197001252e-16,
+  "test_rows": 677
+}

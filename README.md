@@ -52,8 +52,9 @@ Run these commands from the repository root. Each phase expects the outputs of e
 | `python -m scripts.run_phase3` | Compares candidate classifiers with repeated stratified cross-validation and saves the model with the best ROC AUC | `reports/cv_results.csv`, `artifacts/model.joblib` |
 | `python -m scripts.run_phase4` | Evaluates the saved model on held-out and external-hospital records; selects a high-sensitivity threshold using training data | Test metrics and plots in `reports/`, `artifacts/threshold.json` |
 | `python -m scripts.run_phase5` | Calculates model coefficients (when available) and permutation importance by test set | `reports/coefficients.csv`, `reports/importance_by_test_set.csv`, `reports/importance.png` |
+| `python -m scripts.run_shap` | Computes exact linear SHAP explanations for the saved logistic-regression model and held-out hospital sets | `reports/shap_global_importance.png`, `reports/shap_global_importance.csv`, `reports/shap_importance_by_test_set.csv`, `reports/shap_local_explanations.csv` |
 
-To rerun just one phase, make sure its required earlier outputs are present. Phase 3 overwrites the selected model, and Phases 4-5 use the saved model and splits.
+To rerun just one phase, make sure its required earlier outputs are present. Phase 3 overwrites the selected model, and Phases 4-5 and the SHAP analysis use the saved model and splits.
 
 ## Predict for one patient
 
@@ -75,7 +76,7 @@ docker compose up --build
 
 Open [http://localhost:5173](http://localhost:5173). The first build installs dependencies and generates the model artifacts in the container. Stop the services with `Ctrl+C`; use `docker compose down` to remove the containers. The named `pgdata` volume retains saved prediction history across container restarts. To also remove that stored history, run `docker compose down --volumes`.
 
-The web form accepts the supported fields below, permits unknown fields to be left blank, and shows recent checks. Predictions and inputs are stored in the local PostgreSQL database configured by `docker-compose.yml`.
+The web form accepts the supported fields below, permits unknown fields to be left blank, and shows recent checks. Each result also includes the five largest local SHAP contributions, grouped by input field and described as raising or lowering the model score relative to its training baseline. These are model attributions, not causes or medical importance. Predictions and inputs are stored in the local PostgreSQL database configured by `docker-compose.yml`.
 
 ## Input fields
 
